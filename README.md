@@ -3,9 +3,9 @@ Repositorio para mantener algunos pequeños scripts para hacerme la vida fácil 
 
 ## Aplicaciones
 * Actualizar: pues eso
+* switchVirt: cambia entre Virtualbox y KVM modificando los módulos del kernel cargados 
 
 
-## Overview
 
 ## Appendix
 ### About the author
